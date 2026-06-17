@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-17T07:36:10.769675Z",
+  "_captured_run_id": "r_019ed482467971b2b98acf8847255b78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA _null_ completed. Output written to fileref _seed (/tmp/work/input/Seattle_Wages.csv)",
+    "NOTE: Reading from fileref ./input/Seattle_Wages.csv (input/Seattle_Wages.csv)",
+    "NOTE: Read 13 rows from ./input/Seattle_Wages.csv.",
+    "NOTE: Wrote WORK.SEATTLE_WAGES (13 rows, 8 columns).",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

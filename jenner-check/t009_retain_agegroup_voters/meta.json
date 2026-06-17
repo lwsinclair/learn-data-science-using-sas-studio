@@ -1,0 +1,8 @@
+{
+  "bundle": "t009_retain_agegroup_voters",
+  "source_file": "Example Code/Program 6.9.sas",
+  "source_blob_sha": "6649c327292c4f57d57ba74ff867958a91127173",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "RETAIN reorder + conditional DELETE + IF/ELSE age-group bucketing on voters (book verbatim). infile path rewritten to ./input, materialized in autoexec from the bundled CSV."
+}

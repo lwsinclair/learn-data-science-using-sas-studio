@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-17T07:36:07.264728Z",
+  "_captured_run_id": "r_019ed48242c679b2a24fb8ea134326a3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA _null_ completed. Output written to fileref _seed (/tmp/work/input/Voters_A.csv)",
+    "NOTE: Reading from fileref ./input/Voters_A.csv (input/Voters_A.csv)",
+    "NOTE: Read 100 rows from ./input/Voters_A.csv.",
+    "NOTE: Wrote voters_format (100 rows, 10 columns).",
+    "NOTE: Read 100 rows from voters_format."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

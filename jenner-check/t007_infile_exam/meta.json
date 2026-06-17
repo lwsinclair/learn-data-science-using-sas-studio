@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_infile_exam",
+  "source_file": "Example Code/Program 2.6.sas",
+  "source_blob_sha": "cca6c4f08da4498daf25a60ab62494343f7bf8cc",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "INFILE delimited read of Exam.txt (book verbatim). Book path /folders/myfolders rewritten to ./input and the file is materialized in autoexec from the bundled data so the read runs with no external upload; added a PROC PRINT."
+}

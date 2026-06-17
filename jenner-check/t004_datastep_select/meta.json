@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_datastep_select",
+  "source_file": "Example Code/Program 5.3.sas",
+  "source_blob_sha": "056177d023ac882fec11ef54b7226d403dcb0c6a",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "DATA step SELECT(age) group-select on SASHELP.CLASS, verbatim plus its PROC PRINT."
+}

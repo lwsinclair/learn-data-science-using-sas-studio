@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_datastep_do_loop",
+  "source_file": "Example Code/Program 5.5.sas",
+  "source_blob_sha": "58fb99898880414a9cb2e65b93e22403a1f7e0c0",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "Iterative DO loop with OUTPUT; added a PROC PRINT so the per-iteration rows are observable."
+}

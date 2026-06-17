@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-17T07:33:09.278318Z",
+  "_captured_run_id": "r_019ed47f8bbf742381d5ed9930254b18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table europeancars created.",
+    "NOTE: PROC PRINT completed: 2 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

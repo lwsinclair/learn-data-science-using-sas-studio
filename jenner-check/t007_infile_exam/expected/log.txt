@@ -1,0 +1,21 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref _SEED assigned to ./input/Exam.txt.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _seed (/tmp/work/input/Exam.txt)
+NOTE: DATA _null_ completed. Output written to fileref _seed (/tmp/work/input/Exam.txt)
+NOTE: DATA examdata
+
+NOTE: Reading from fileref ./input/Exam.txt (input/Exam.txt)
+
+NOTE: Read 5 rows from ./input/Exam.txt.
+NOTE: Wrote examdata (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=examdata
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

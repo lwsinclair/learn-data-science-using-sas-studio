@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T07:33:10.132328Z",
+  "_captured_run_id": "r_019ed47f8f1c76319526aaa326bec553",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 19 rows from sashelp.class.",
+    "NOTE: Wrote MYDATA (19 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 19 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

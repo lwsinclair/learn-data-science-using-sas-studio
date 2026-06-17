@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-17T07:33:11.654044Z",
+  "_captured_run_id": "r_019ed47f95c17491afe3c50c56c531be",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote NYC_crime (5 rows, 1 columns).",
+    "NOTE: Read 5 rows from DATALINES.",
+    "NOTE: Wrote NYC_crime_dim (5 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

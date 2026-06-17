@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_sgplot_hbar_type",
+  "source_file": "Example Code/Program 2.2.sas",
+  "source_blob_sha": "2c253873e42247ed149e1bbb40736045f329d93e",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "PROC SGPLOT HBAR (mean MPG_CITY by type) of SASHELP.CARS, verbatim."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_print_cars",
+  "source_file": "Example Code/Program 2.1.sas",
+  "source_blob_sha": "6481a52fe7a535dc1605faef95cf8319e110a28a",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "PROC PRINT of SASHELP.CARS, verbatim from the book."
+}

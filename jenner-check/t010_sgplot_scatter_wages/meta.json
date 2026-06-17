@@ -1,0 +1,8 @@
+{
+  "bundle": "t010_sgplot_scatter_wages",
+  "source_file": "Example Code/Program 3.1.sas",
+  "source_blob_sha": "db567f1baedf5843f533d8e69135e8e120d9ef4b",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "PROC SGPLOT SCATTER (book verbatim). WORK.SEATTLE_WAGES reconstructed in autoexec from the bundled Seattle wages CSV (the dataset the book imports via SAS Studio)."
+}

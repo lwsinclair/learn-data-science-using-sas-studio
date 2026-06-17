@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_datalines_nyc",
+  "source_file": "Example Code/Program 3.4.sas",
+  "source_blob_sha": "e03dad295f78a61914cc50aac8161bf99a8949e3",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "Two DATALINES DATA steps assembling NYC borough crime data; added a PROC PRINT to show the assembled dataset."
+}

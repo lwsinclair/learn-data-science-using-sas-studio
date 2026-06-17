@@ -1,0 +1,43 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref _SEED assigned to ./input/Voters_A.csv.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _seed (/tmp/work/input/Voters_A.csv)
+NOTE: DATA _null_ completed. Output written to fileref _seed (/tmp/work/input/Voters_A.csv)
+NOTE: DATA voters_enroll
+
+NOTE: Reading from fileref ./input/Voters_A.csv (input/Voters_A.csv)
+
+NOTE: Read 100 rows from ./input/Voters_A.csv.
+NOTE: Wrote voters_enroll (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA voters_democrat
+
+
+NOTE: Read 100 rows from voters_enroll.
+NOTE: Wrote voters_democrat (24 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA voters_republican
+
+
+NOTE: Read 100 rows from voters_enroll.
+NOTE: Wrote voters_republican (24 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=voters_enroll
+
+NOTE: PROC PRINT completed: 3 observations printed, 9 variables
+NOTE: PROC PRINT data=voters_democrat
+
+NOTE: PROC PRINT completed: 3 observations printed, 9 variables
+NOTE: PROC PRINT data=voters_republican
+
+NOTE: PROC PRINT completed: 3 observations printed, 9 variables

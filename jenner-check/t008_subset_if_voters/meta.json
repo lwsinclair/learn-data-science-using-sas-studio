@@ -1,0 +1,8 @@
+{
+  "bundle": "t008_subset_if_voters",
+  "source_file": "Example Code/Program 6.6.sas",
+  "source_blob_sha": "4f8b9b89092f6ea617ee42d67e89fd22575d5390",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "Subsetting-IF split of voters into Democrat/Republican (book verbatim). infile path rewritten to ./input/Voters_A.csv, which autoexec materializes from the bundled CSV; logic unchanged."
+}

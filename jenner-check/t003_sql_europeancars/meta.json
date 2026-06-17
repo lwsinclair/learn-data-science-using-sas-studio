@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_sql_europeancars",
+  "source_file": "Example Code/Program 5.1.sas",
+  "source_blob_sha": "e05f815c799514c4d1f1a05179125b71576c0fdb",
+  "source_commit": "e16ca4277ce29fbee4bc54b8f35a0515d22956b3",
+  "tier": "real_data",
+  "notes": "PROC SQL CREATE TABLE ... WHERE origin=Europe; libname target rewritten from newlib to WORK (env), SELECT/WHERE logic unchanged; added a PROC PRINT to show the result."
+}

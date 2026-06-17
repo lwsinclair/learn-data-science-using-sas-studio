@@ -1,0 +1,29 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Fileref _SEED assigned to ./input/Voters_A.csv.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref _seed (/tmp/work/input/Voters_A.csv)
+NOTE: DATA _null_ completed. Output written to fileref _seed (/tmp/work/input/Voters_A.csv)
+NOTE: DATA voters_format
+
+NOTE: Reading from fileref ./input/Voters_A.csv (input/Voters_A.csv)
+
+NOTE: Read 100 rows from ./input/Voters_A.csv.
+NOTE: Wrote voters_format (100 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA voters_retain
+
+
+NOTE: Read 100 rows from voters_format.
+NOTE: Wrote voters_retain (99 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=voters_retain
+
+NOTE: PROC PRINT completed: 99 observations printed, 11 variables
